@@ -47,5 +47,4 @@ Se você quiser contribuir porfavor sinta-se livre :heart:.
 |![Evoluim](https://evolium.ao/assets/image/logo.png) |Evoluim | A Evoluim é uma empresa angolana apaixonada por tecnologia, dedicada ao desenvolvimento de software e design inovador.| https://evolium.ao/ |PHP, Laravel, Flutter, SQL, Angular| Angola |
 |![Zuinder](https://www.zuinder.com/brand/zuinder-icon.png) | Zuinder | Software development, mobile apps, IT consulting and AI solutions company based in Luanda, Angola, also operating in Portugal and China. Creator of the Tudobala marketplace. | https://www.zuinder.com | JavaScript, SQL | Luanda, Angola |
 ## Note:
-
-- ***Informations taken from Linkedin, Jobartis, ItJobs, etc.***
+-***Informations taken from Linkedin, Jobartis, their websites, and some developers feedback.***
